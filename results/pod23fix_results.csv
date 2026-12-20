@@ -1,0 +1,3 @@
+case,layout,supply_x_rack,supply_m3s,supply_CFM,hottest_inlet_C,hottest_rack,mean_inlet_C,racks_over_27C,racks_over_32C,RCI_HI_pct,RTI_pct,return_T_C,energy_balance_pct,POD23_max_inlet_C,POD19_max_inlet_C
+current_q100_rerun,current,1.0,50.32,106629,36.0,POD23_R04,17.7,29,6,100.0,98.8,28.52,98.8,36.0,
+pod23fix_q100,pod23fix,1.0,50.32,106629,33.4,POD24_R07,17.7,28,2,100.0,98.8,28.52,98.8,22.7,26.4
